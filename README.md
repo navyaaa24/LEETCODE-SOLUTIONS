@@ -22,6 +22,7 @@
 | [0283-move-zeroes](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0303-range-sum-query-immutable) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
@@ -160,6 +161,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0706-design-hashmap](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0904-fruit-into-baskets) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -331,6 +333,7 @@
 | [0225-implement-stack-using-queues](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
@@ -365,4 +368,8 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0706-design-hashmap) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
