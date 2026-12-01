@@ -302,12 +302,14 @@
 | [0303-range-sum-query-immutable](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0303-range-sum-query-immutable) |
 | [0706-design-hashmap](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0707-design-linked-list) |
+| [0933-number-of-recent-calls](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Merge Sort
 |  |
@@ -372,4 +374,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
