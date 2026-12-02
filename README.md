@@ -303,6 +303,7 @@
 | [0303-range-sum-query-immutable](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0303-range-sum-query-immutable) |
 | [0706-design-hashmap](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
@@ -340,6 +341,7 @@
 | [0682-baseball-game](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/1441-build-an-array-with-stack-operations) |
@@ -377,8 +379,10 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/navyaaa24/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
